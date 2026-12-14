@@ -1,0 +1,102 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 0 0% 3.9%;
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 3.9%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 3.9%;
+    --primary: 211 100% 50%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 240 5% 96%;
+    --secondary-foreground: 240 6% 10%;
+    --muted: 240 5% 96%;
+    --muted-foreground: 240 4% 46%;
+    --accent: 240 5% 96%;
+    --accent-foreground: 240 6% 10%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 240 6% 90%;
+    --input: 240 6% 90%;
+    --ring: 211 100% 50%;
+    --radius: 0.75rem;
+    --success: 142 69% 45%;
+    --warning: 35 100% 50%;
+  }
+
+  .dark {
+    --background: 0 0% 3.9%;
+    --foreground: 0 0% 98%;
+    --card: 0 0% 3.9%;
+    --card-foreground: 0 0% 98%;
+    --popover: 0 0% 3.9%;
+    --popover-foreground: 0 0% 98%;
+    --primary: 0 0% 98%;
+    --primary-foreground: 0 0% 9%;
+    --secondary: 0 0% 14.9%;
+    --secondary-foreground: 0 0% 98%;
+    --muted: 0 0% 14.9%;
+    --muted-foreground: 0 0% 63.9%;
+    --accent: 0 0% 14.9%;
+    --accent-foreground: 0 0% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 0 0% 14.9%;
+    --input: 0 0% 14.9%;
+    --ring: 0 0% 83.1%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", "Segoe UI", system-ui, sans-serif;
+  }
+  .leaflet-container {
+    font-family: inherit;
+  }
+}
+
+/* Map path styling (Leaflet applies these via `className`) */
+@layer components {
+  .trail-route {
+    stroke: hsl(var(--primary));
+  }
+  .trail-route-dim {
+    stroke: hsl(var(--muted-foreground));
+  }
+  .trail-highlight {
+    stroke: hsl(var(--warning));
+  }
+  .trail-stay {
+    stroke: hsl(var(--background));
+    fill: hsl(var(--foreground));
+  }
+  .trail-start {
+    stroke: hsl(var(--background));
+    fill: hsl(var(--success));
+  }
+  .trail-end {
+    stroke: hsl(var(--background));
+    fill: hsl(var(--destructive));
+  }
+  .trail-me {
+    stroke: hsl(var(--background));
+    fill: hsl(var(--primary));
+  }
+  .trail-accuracy {
+    stroke: hsl(var(--primary));
+    fill: hsl(var(--primary));
+  }
+  .trail-place {
+    stroke: hsl(var(--primary));
+    fill: hsl(var(--primary));
+  }
+}

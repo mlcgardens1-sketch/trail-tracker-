@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+*.egg-info/
+.env
+.env.*
+*.pem
+*.key
+.github-transfer/
+.workshop/
+
